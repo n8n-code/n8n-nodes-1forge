@@ -53,11 +53,29 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Forex | Get quotes for all symbols, Get a list of symbols for which we provide realtime quotes |
-| Finance | Get quotes for all symbols, Get a list of symbols for which we provide realtime quotes |
-| Quotes | Get quotes for all symbols, Get a list of symbols for which we provide realtime quotes |
+<details>
+<summary><b>Forex</b> (2 operations)</summary>
+
+- Get quotes for all symbols
+- Get a list of symbols for which we provide real time quotes
+
+</details>
+
+<details>
+<summary><b>Finance</b> (2 operations)</summary>
+
+- Get quotes for all symbols
+- Get a list of symbols for which we provide real time quotes
+
+</details>
+
+<details>
+<summary><b>Quotes</b> (2 operations)</summary>
+
+- Get quotes for all symbols
+- Get a list of symbols for which we provide real time quotes
+
+</details>
 
 ---
 

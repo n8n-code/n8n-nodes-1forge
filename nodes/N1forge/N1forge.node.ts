@@ -11,7 +11,7 @@ export class N1forge implements INodeType {
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Stock and Forex Data and Realtime Quotes',
+		description: 'Stock and Forex Realtime Quotes Data',
 		defaults: { name: '1forge' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
