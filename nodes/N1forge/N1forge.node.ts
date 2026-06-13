@@ -4,32 +4,32 @@ import { financeDescription } from './resources/finance';
 import { quotesDescription } from './resources/quotes';
 
 export class N1forge implements INodeType {
-	description: INodeTypeDescription = {
-		displayName: '1forge',
-		name: 'N8nDevN1forge',
-		icon: { light: 'file:./1forge.svg', dark: 'file:./1forge.dark.svg' },
-		group: ['input'],
-		version: 1,
-		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Stock and Forex Realtime Quotes Data',
-		defaults: { name: '1forge' },
-		usableAsTool: true,
-		inputs: [NodeConnectionTypes.Main],
-		outputs: [NodeConnectionTypes.Main],
-		credentials: [
-			{
-				name: 'N8nDevN1forgeApi',
-				required: true,
-			},
-		],
-		requestDefaults: {
-			baseURL: '={{\$credentials.url}}',
-			headers: {
-				Accept: 'application/json',
-				'Content-Type': 'application/json',
-			},
-		},
-		properties: [
+        description: INodeTypeDescription = {
+                displayName: '1forge',
+                name: 'N8nDevN1forge',
+                icon: { light: 'file:./1forge.svg', dark: 'file:./1forge.dark.svg' },
+                group: ['input'],
+                version: 1,
+                subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+                description: 'Stock and Forex Realtime Quotes Data',
+                defaults: { name: '1forge' },
+                usableAsTool: true,
+                inputs: [NodeConnectionTypes.Main],
+                outputs: [NodeConnectionTypes.Main],
+                credentials: [
+                        {
+                                name: 'N8nDevN1forgeApi',
+                                required: true,
+                        },
+                ],
+                requestDefaults: {
+                        baseURL: '={{\$credentials.url}}',
+                        headers: {
+                                Accept: 'application/json',
+                                'Content-Type': 'application/json',
+                        },
+                },
+                properties: [
 		{
 			"displayName": "Resource",
 			"name": "resource",
@@ -57,6 +57,6 @@ export class N1forge implements INodeType {
 		...forexDescription,
 		...financeDescription,
 		...quotesDescription
-		],
-	};
+                ],
+        };
 }
